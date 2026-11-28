@@ -1,0 +1,11 @@
+# Melody in Frame entry — local run artefacts only.
+# The entry itself is main.py + README.md + LICENSE; nothing else ships.
+/output/
+entry.png
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
